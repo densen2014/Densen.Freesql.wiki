@@ -19,6 +19,8 @@
 ```
 [源码](https://github.com/densen2014/Densen.Freesql/blob/master/src/BootstrapBlazor.DataAcces.FreeSql/FreeSqlServiceCollectionExtensions.cs#L61)
 
+表格组件使用参数[ConnectionString](https://github.com/densen2014/Densen.Freesql/blob/master/src/BootstrapBlazor.DataAcces.FreeSql/Components/TableAmeProBase.cs#L251) [动态切换数据库](https://github.com/densen2014/Densen.Freesql/blob/master/src/BootstrapBlazor.DataAcces.FreeSql/FreeSqlDataService.cs#L48)
+
 ### 表格页面组件基类
 
 基于身份验证扩展声明 DSID 生成连接字符串动态切换当前用户数据库
@@ -153,9 +155,6 @@ public class AdminBase : ComponentBase
              ConnectionString="@ConnectionString">
 </TableAmePro> 
 ```
-
-使用参数[ConnectionString](https://github.com/densen2014/Densen.Freesql/blob/master/src/BootstrapBlazor.DataAcces.FreeSql/Components/TableAmeProBase.cs#L251)[动态切换数据库](https://github.com/densen2014/Densen.Freesql/blob/master/src/BootstrapBlazor.DataAcces.FreeSql/FreeSqlDataService.cs#L48)
-
 
 ### 身份验证扩展
 
