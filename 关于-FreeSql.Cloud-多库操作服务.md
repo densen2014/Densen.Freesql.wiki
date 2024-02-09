@@ -17,7 +17,7 @@
     //全功能版
     builder.Services.AddTransient(typeof(FreeSqlDataService<>));
 ```
-[源码](https://github.com/densen2014/Densen.Freesql/blob/master/src/BootstrapBlazor.DataAcces.FreeSql/FreeSqlServiceCollectionExtensions.cs)
+[源码](https://github.com/densen2014/Densen.Freesql/blob/master/src/BootstrapBlazor.DataAcces.FreeSql/FreeSqlServiceCollectionExtensions.cs#L61)
 
 ### 表格页面组件基类
 
