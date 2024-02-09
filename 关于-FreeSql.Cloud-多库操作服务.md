@@ -86,7 +86,7 @@ public class AdminBase : ComponentBase
         if (User != null)
         {
             var connectionString = User!.Claims.FirstOrDefault(c => c.Type == "DSID")?.Value;
-            if (connectionString != null)
+            if (!string.IsNullOrWhiteSpace(connectionString))
             {
                 ConnectionString = await GenConnectionString(connectionString);
                 if (fsqlCloud != null && ConnectionString != null)
