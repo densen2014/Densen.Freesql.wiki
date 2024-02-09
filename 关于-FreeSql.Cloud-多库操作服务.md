@@ -21,6 +21,8 @@
 
 ### 表格页面组件基类
 
+基于身份验证扩展声明 DSID 生成连接字符串动态切换当前用户数据库
+
 ```
 using BootstrapBlazor.Components;
 using Densen.DataAcces.FreeSql;
