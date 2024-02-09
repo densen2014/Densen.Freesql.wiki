@@ -154,9 +154,7 @@ public class AdminBase : ComponentBase
 </TableAmePro> 
 ```
 
-使用参数ConnectionString动态切换数据库
-https://github.com/densen2014/Densen.Freesql/blob/master/src/BootstrapBlazor.DataAcces.FreeSql/Components/TableAmeProBase.cs#L251
-https://github.com/densen2014/Densen.Freesql/blob/master/src/BootstrapBlazor.DataAcces.FreeSql/FreeSqlDataService.cs#L48
+使用参数[ConnectionString](https://github.com/densen2014/Densen.Freesql/blob/master/src/BootstrapBlazor.DataAcces.FreeSql/Components/TableAmeProBase.cs#L251)[动态切换数据库](https://github.com/densen2014/Densen.Freesql/blob/master/src/BootstrapBlazor.DataAcces.FreeSql/FreeSqlDataService.cs#L48)
 
 
 ### 身份验证扩展
