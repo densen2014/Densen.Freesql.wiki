@@ -30,6 +30,7 @@ using Microsoft.AspNetCore.Components.Authorization;
 using System.Diagnostics.CodeAnalysis;
 using System.Security.Claims;
 using static Microsoft.Extensions.DependencyInjection.FreeSqlServiceCollectionExtensions;
+
 public class AdminBase : ComponentBase
 {
 
